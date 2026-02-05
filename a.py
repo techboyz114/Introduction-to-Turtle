@@ -5,7 +5,7 @@ sc.bgcolor("pink")
 sc.title("Welcome to Turtle Window")
 T=turtle.Turtle()
 print("Enter your choice : \n 1. Square \n 2.Triangle \n 3. Octagon \n 4. Hexagon")
-choice=int(input("Enter your choice : "))
+choice=int(input("Enter your choice: "))
 if choice==1:
     for i in range(4):
         T.forward(100)
